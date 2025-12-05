@@ -97,3 +97,7 @@
 #        print('is an anargram')
 #else:
 #    print('is not an anargram')
+# TABLE =====================================================
+#n=int(input('enter a number:'))
+#for i in range(1,n+1):
+#    print(n,'x',i,'=',n*i)
