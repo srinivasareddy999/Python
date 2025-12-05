@@ -101,3 +101,40 @@
 #n=int(input('enter a number:'))
 #for i in range(1,n+1):
 #    print(n,'x',i,'=',n*i)
+# PATTERNS ==================================================
+#n=int(input('enter a nubmer:'))
+#for i in range(1,n+1):
+#    for j in range(1,n+1):
+#        print('*',end=' ')
+#    print()
+# ============================================================
+#n=int(input('enter a number:'))
+#for i in range(1,n+1):
+#    for j in range(i):
+#        print('*',end=' ')
+#    print()   
+# ============================================================
+#n=int(input('enter a number:'))
+#for i in range(1,n):
+#    for j in range(1,n-i):
+#        print(' ',end=' ')
+#    for k in range(i):
+#        print('*',end=' ')
+#    print()
+#=============================================================
+#n=int(input('enter a number:'))
+#for i in range(1,n):
+#    for j in range(1,n-i):
+#        print(' ',end='')
+#    for k in range(i):
+#        print('*',end=' ')
+#    print()
+#=============================================================
+#n=int(input('enter a number:'))
+#for i in range(1,n):
+#    for j in range(i-1):
+#        print(' ',end='')
+#    for k in range(n-i):
+#        print('*',end=' ')
+#    print()
+#=============================================================
